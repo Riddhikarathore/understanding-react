@@ -15,3 +15,16 @@ body{
 body{
   background-color: black;
 }
+
+.card{
+  margin: 20px;
+  background-color: pink;
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.nav{
+  background-color: blue;
+  padding: 10px;
+  
+}
